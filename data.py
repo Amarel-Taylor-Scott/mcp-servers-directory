@@ -493,4 +493,12 @@ SERVERS: list[Server] = [
            install="pip install markitdown-mcp",
            repo="https://github.com/microsoft/markitdown",
            tags=("markdown", "documents", "conversion", "local")),
+
+    Server("SocialMediaScraper", "Plan social-data requests offline from a dated 197-operation catalog; optional retrieval needs an explicitly enabled prepaid API key.",
+           Category.data_apis, "SocialMediaScraper (aistudio12)", official=False,
+           language="JavaScript", transports=(Transport.stdio,),
+           install="npm exec --yes --ignore-scripts --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp",
+           repo="https://github.com/aistudio12/socialmediascraper-mcp-node",
+           homepage="https://socialmediascraper.org/", auth_required=True,
+           tags=("social-media", "offline-planning", "prepaid-api", "request-preview")),
 ]
