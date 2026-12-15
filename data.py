@@ -410,6 +410,11 @@ SERVERS: list[Server] = [
            homepage="https://corpusiq.io",
            auth_required=True,
            tags=("business-data", "analytics", "finance", "oauth", "read-only")),
+    Server("AutoCat MCP", "Read-only Solana token risk data for agents: RugCheck score with its open risk flags, mint and freeze authority, LP locked, top holder, Token-2022 transfer fee, price and liquidity; no wallet or API key.",
+           Category.data_apis, "AutoCat", language="JavaScript",
+           install="npx -y github:ij8055563-wq/Autocat-mec",
+           repo="https://github.com/ij8055563-wq/Autocat-mec",
+           tags=("solana", "token", "risk", "read-only", "mcp")),
 
     # --- Monitoring ---
     Server("Mux", "Inspect video asset status, captions and playback quality in a Mux account. Available actions depend on token permissions.",
