@@ -82,6 +82,13 @@ class Server:
 # Registry — curated, public MCP servers (links only; no vendored code).
 # ---------------------------------------------------------------------------
 SERVERS: list[Server] = [
+    Server("SealedIn MCP", "Free model and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separate and prepaid.",
+           Category.ai_ml, "SealedIn", official=True, language="JavaScript",
+           transports=(Transport.stdio, Transport.http),
+           install="npx -y sealedin-mcp@0.2.0",
+           repo="https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+           homepage="https://sealedin.ai/mcp", tags=("privacy", "models", "uncensored", "abliterated")),
+
     # --- Filesystem & local ---
     Server("Filesystem", "Read/write files within allowed directories, with path sandboxing.",
            Category.filesystem, "Anthropic (reference)", official=True, language="TypeScript",
