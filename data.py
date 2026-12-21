@@ -533,4 +533,9 @@ SERVERS: list[Server] = [
            install="pip install markitdown-mcp",
            repo="https://github.com/microsoft/markitdown",
            tags=("markdown", "documents", "conversion", "local")),
+    Server("LinkedCamp MCP", "Hosted remote MCP server for LinkedCamp LinkedIn and email outreach: campaigns, lead lists, sequences, unified inbox and analytics.",
+           Category.productivity, "LinkedCamp", official=True, transports=(Transport.http,),
+           install="(remote OAuth 2.1 + PKCE or API key) https://mcp.linkedcamp.com/mcp",
+           repo="https://github.com/LinkedCamp/linkedcamp-mcp", homepage="https://docs.linkedcamp.com/mcp/overview",
+           auth_required=True, tags=("linkedin", "outreach", "sales", "campaigns", "inbox")),
 ]
