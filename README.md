@@ -76,13 +76,14 @@ Search defaults to the server catalog. Use `--scope all` to include ta-amps seed
 | [Resend](https://github.com/resend/resend-mcp) | Send email and manage contacts or broadcasts in the authorized Resend account. | Resend ✅ |  | http 🔑 | `(remote HTTP) https://mcp.resend.com/mcp` |
 | [Slack](https://docs.slack.dev/ai/slack-mcp-server/) | Read conversations, search messages and post with the granted scopes of a registered Slack app. | Slack ✅ |  | http 🔑 | `(remote OAuth) https://mcp.slack.com/mcp` |
 
-### Data & APIs (8)
+### Data & APIs (9)
 
 | Server | Description | Maintainer | Lang | Transport | Install |
 |--------|-------------|------------|------|-----------|---------|
 | [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs) | Read-only hosted MCP server connecting agents to business, finance, e-commerce, and analytics APIs (QuickBooks, Shopify, HubSpot, Stripe, GA4); paid SaaS with 30-day free trial. | CorpusIQ ✅ |  | http 🔑 | `(remote OAuth 2.1) https://mcp2.corpusiq.io/mcp` |
 | [Data Commons](https://github.com/datacommonsorg/agent-toolkit) | Find public statistics for places, compare time series and retrieve sources with a Data Commons API key. | Data Commons ✅ | Python | http 🔑 | `(remote HTTP) https://api.datacommons.org/mcp` |
 | [FairValid](https://github.com/moonlitnayeem/fairvalid-ai) | Verify email addresses, inspect job results and discover selected B2B contacts; account and credits required. | FairValid ✅ |  | http 🔑 | `(remote OAuth or scoped API key) https://mcp.fairvalid.com/mcp` |
+| [Lead Scorer](https://github.com/nymphar-ai/lead-scorer-plugin) | Monitor market posts and comments, schedule approved LinkedIn content, qualify leads, and track sales opportunities through close. | NYMPHAR.AI ✅ |  | http 🔑 | `(remote OAuth 2.1) https://mcp.lead-scorer.com/mcp` |
 | [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) | Check availability and get quotes for peer-to-peer luxury and EV rentals. Booking takes place in the app. | PocketList Inc ✅ |  | http  | `(remote HTTP) https://pocketdrives.ai/mcp` |
 | [Time](https://github.com/modelcontextprotocol/servers) | Timezone-aware current time and conversions. | Anthropic (reference) ✅ | Python | stdio  | `uvx mcp-server-time` |
 | [World Bank Data360](https://github.com/worldbank/data360-mcp) | Find development indicators, definitions and country time series. Run from the upstream checkout. | World Bank ✅ | Python | http, sse  | `uv sync && uv run poe serve` |
