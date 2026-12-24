@@ -580,4 +580,9 @@ SERVERS: list[Server] = [
            install="(remote HTTP) https://mcp.leadsets.ai",
            repo="https://github.com/leadsets/leadsets-mcp", homepage="https://www.leadsets.ai",
            auth_required=True, tags=("b2b-data", "enrichment", "lead-generation", "email-verification")),
+    Server("MartLLM", "List 1,462 text, image, video and audio models, look up one, and get a price quote from competing sellers before a request runs.",
+           Category.ai_ml, "MartLLM, Inc.", official=True, transports=(Transport.http,),
+           install="(remote HTTP, keyless) https://api.martllm.com/mcp/public",
+           repo="https://github.com/AL-Global-Org/martllm-claude-plugin", homepage="https://martllm.com/docs/mcp",
+           tags=("models", "pricing", "media", "marketplace", "hosted")),
 ]
