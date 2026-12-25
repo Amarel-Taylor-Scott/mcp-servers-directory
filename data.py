@@ -445,6 +445,13 @@ SERVERS: list[Server] = [
            homepage="https://corpusiq.io",
            auth_required=True,
            tags=("business-data", "analytics", "finance", "oauth", "read-only")),
+    Server("TxGuard", "Pre-sign security checks for AI agents: simulates unsigned EVM and Solana transactions, tests tokens for honeypots, and inspects addresses, EIP-712 signatures and x402 payment requests, returning ALLOW/WARN/BLOCK.",
+           Category.finance, "idioma", transports=(Transport.http,),
+           install="(remote Streamable HTTP) https://txguard.aiutino-sfida.workers.dev/mcp",
+           repo="https://github.com/idioma/txguard",
+           homepage="https://txguard.aiutino-sfida.workers.dev",
+           auth_required=False,
+           tags=("security", "crypto", "pre-sign", "x402", "read-only")),
 
     # --- Monitoring ---
     Server("Mux", "Inspect video asset status, captions and playback quality in a Mux account. Available actions depend on token permissions.",
