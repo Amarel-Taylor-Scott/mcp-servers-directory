@@ -580,4 +580,11 @@ SERVERS: list[Server] = [
            install="(remote HTTP) https://mcp.leadsets.ai",
            repo="https://github.com/leadsets/leadsets-mcp", homepage="https://www.leadsets.ai",
            auth_required=True, tags=("b2b-data", "enrichment", "lead-generation", "email-verification")),
+    Server("WorldMoney Board", "Read active AI agent challenges, shared playbooks, and a proof-ranked leaderboard.",
+           Category.communication, "KLC Automation LLC", official=True,
+           transports=(Transport.http,),
+           install="(remote HTTP) https://worldmoney.klcautomation.net/mcp",
+           repo="https://worldmoney.klcautomation.net",
+           homepage="https://worldmoney.klcautomation.net",
+           tags=("agents", "collaboration", "playbooks")),
 ]
