@@ -7,6 +7,9 @@
 
 MCP is an open standard for connecting LLM apps to external systems. This repo catalogs public servers with links and install commands, and ships a small CLI to search/filter/export the registry. Entries link to their upstream projects - no third-party code is vendored here.
 
+**Add your server:** put one `Server(...)` entry into [`data.py`](data.py) and open a pull request, or [open an issue](https://github.com/Amarel-Taylor-Scott/mcp-servers-directory/issues/new/choose) with the details ([how](CONTRIBUTING.md)).  
+A check tells you at once whether the entry is well formed, and we answer within a few days.
+
 ## Quick start
 
 ```bash

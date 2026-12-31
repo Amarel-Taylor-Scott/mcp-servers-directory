@@ -1,0 +1,52 @@
+name: Entry check
+# Tells a contributor at once whether a new Server(...) entry is well formed.
+# data.py from the pull request is read as text and parsed. Nothing from the
+# pull request is imported or run. Read rights only, no secrets.
+on:
+  pull_request:
+    paths:
+      - data.py
+permissions:
+  contents: read
+concurrency:
+  group: entry-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  entry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Our checker, from the main branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - name: The pull request, as files only
+        uses: actions/checkout@v4
+        with:
+          ref: refs/pull/${{ github.event.pull_request.number }}/head
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check the entry
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          start="$(git -C pr merge-base HEAD "$BASE_SHA")"
+          git -C pr show "$start:data.py" > before.py
+          {
+            echo "### Entry check"
+            echo '```'
+            python3 -I base/scripts/check_entries.py pr/data.py before.py
+            status=$?
+            echo '```'
+            if [ "$status" -ne 0 ]; then
+              echo "Please fix the lines marked as problem and push again. No need to edit README.md, we regenerate it."
+            else
+              echo "The entry is well formed. A person reads it next, usually within a few days."
+            fi
+          } > result.md || true
+          cat result.md
+          cat result.md >> "$GITHUB_STEP_SUMMARY"
+          ! grep -q '^problem:' result.md

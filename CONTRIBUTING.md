@@ -12,6 +12,11 @@ code is vendored.
 3. Run `pytest -q` (registry integrity + CLI smoke).
 4. Open a PR describing the addition and linking the upstream project.
 
+Steps 2 and 3 are optional: we regenerate `README.md` when we merge. On every
+pull request a check reads your entry and says at once whether it is well
+formed. You can run the same check yourself: `python scripts/check_entries.py data.py`.
+We answer within a few days. No time for a pull request? Open an issue with the details.
+
 If you maintain a listed server and want it corrected or removed, open an issue.
 
 ## Quality bar
