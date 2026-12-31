@@ -401,6 +401,14 @@ SERVERS: list[Server] = [
            install="uvx mcp-obsidian",
            repo="https://github.com/MarkusPfundstein/mcp-obsidian", tags=("notes", "markdown")),
 
+    Server("Ultra", "Connects an AI assistant to a team's Ultra workspace to search team knowledge, use shared skills, and create or find work cards.",
+           Category.memory_knowledge, "Ultra", official=True, language="TypeScript",
+           transports=(Transport.http,),
+           install="(remote OAuth) https://www.ultramcp.com/mcp",
+           repo="https://github.com/ultramcp/ultra-plugins",
+           homepage="https://www.ultramcp.com",
+           auth_required=True, tags=("knowledge", "team", "skills")),
+
     # --- Data & external APIs ---
     Server("Xero Developer Remote MCP", "Read and update authorized accounting data. Starter apps can use a demo organization.",
            Category.finance, "Xero", official=True,
