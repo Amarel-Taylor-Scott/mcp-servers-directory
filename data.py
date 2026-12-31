@@ -444,6 +444,12 @@ SERVERS: list[Server] = [
            Category.data_apis, "Anthropic (reference)", official=True, language="Python",
            install="uvx mcp-server-time",
            repo="https://github.com/modelcontextprotocol/servers", tags=("time", "reference")),  # sml:allow=SML-DUP-001:shared official MCP reference monorepo
+    Server("Lead Scorer", "Monitor market posts and comments, schedule approved LinkedIn content, qualify leads, and track sales opportunities through close.",
+           Category.data_apis, "NYMPHAR.AI", official=True, transports=(Transport.http,),
+           install="(remote OAuth 2.1) https://mcp.lead-scorer.com/mcp",
+           repo="https://github.com/nymphar-ai/lead-scorer-plugin",
+           homepage="https://lead-scorer.com/docs/mcp", auth_required=True,
+           tags=("marketing", "crm", "sales", "linkedin", "oauth")),
     Server("CorpusIQ", "Read-only hosted MCP server connecting agents to business, finance, e-commerce, and analytics APIs (QuickBooks, Shopify, HubSpot, Stripe, GA4); paid SaaS with 30-day free trial.",
            Category.data_apis, "CorpusIQ", official=True, transports=(Transport.http,),
            install="(remote OAuth 2.1) https://mcp2.corpusiq.io/mcp",
