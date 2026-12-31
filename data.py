@@ -82,7 +82,7 @@ class Server:
 # Registry - curated, public MCP servers (links only; no vendored code).
 # ---------------------------------------------------------------------------
 SERVERS: list[Server] = [
-    Server("SealedIn MCP", "Free model and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separate and prepaid.",
+    Server("SealedIn MCP", "List the models, prices and documentation of the SealedIn AI router without an account. Inference is separate and prepaid.",
            Category.ai_ml, "SealedIn", official=True, language="JavaScript",
            transports=(Transport.stdio, Transport.http),
            install="npx -y sealedin-mcp@0.2.0",
@@ -324,7 +324,7 @@ SERVERS: list[Server] = [
            install="(remote OAuth) https://mcp.slack.com/mcp",
            homepage="https://docs.slack.dev/ai/slack-mcp-server/",
            auth_required=True, tags=("chat", "slack", "search")),
-    Server("Peeve", "Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom: answer hand-offs, look up customers, work leads and manage your team.",
+    Server("Peeve", "Answer support hand-offs, look up customers, work leads and manage the team in a Peeve customer support workspace.",
            Category.communication, "Peeve", official=True,
            transports=(Transport.http,),
            install="(remote OAuth) https://mcp.peeve.ai/mcp",
@@ -499,7 +499,7 @@ SERVERS: list[Server] = [
            install="uvx mcp-server-time",
            repo="https://github.com/modelcontextprotocol/servers", tags=("time", "reference")),  # sml:allow=SML-DUP-001:shared official MCP reference monorepo
     Server("Lead Scorer", "Monitor market posts and comments, schedule approved LinkedIn content, qualify leads, and track sales opportunities through close.",
-           Category.data_apis, "NYMPHAR.AI", official=True, transports=(Transport.http,),
+           Category.productivity, "NYMPHAR.AI", official=True, transports=(Transport.http,),
            install="(remote OAuth 2.1) https://mcp.lead-scorer.com/mcp",
            repo="https://github.com/nymphar-ai/lead-scorer-plugin",
            homepage="https://lead-scorer.com/docs/mcp", auth_required=True,
@@ -511,7 +511,7 @@ SERVERS: list[Server] = [
            homepage="https://corpusiq.io",
            auth_required=True,
            tags=("business-data", "analytics", "finance", "oauth", "read-only")),
-    Server("AutoCat MCP", "Read-only Solana token risk data for agents: RugCheck score with its open risk flags, mint and freeze authority, LP locked, top holder, Token-2022 transfer fee, price and liquidity; no wallet or API key.",
+    Server("AutoCat MCP", "Read-only Solana token risk data: RugCheck score and risk flags, mint and freeze authority, liquidity, top holder and price. No wallet or API key.",
            Category.data_apis, "AutoCat", language="JavaScript",
            install="npx -y github:ij8055563-wq/Autocat-mec",
            repo="https://github.com/ij8055563-wq/Autocat-mec",
@@ -530,6 +530,11 @@ SERVERS: list[Server] = [
            Category.monitoring, "Philip Seifi", official=True, language="Swift",
            install="brew install seifip/kilobat/kilobat",
            repo="https://github.com/seifip/kilobat-cli", tags=("network", "macos", "diagnostics")),
+    Server("12happy MCP", "Create, pause and check uptime monitors, read uptime reports, acknowledge incidents and start maintenance windows. Needs a 12happy API key.",
+           Category.monitoring, "12happy", official=True, language="TypeScript",
+           install="npx -y 12happy-mcp",
+           repo="https://github.com/12happyhq/12happy-mcp", homepage="https://www.12hpy.com/mcp",
+           auth_required=True, tags=("uptime", "monitoring", "incidents")),
 
     # --- AI / ML ---
     Server("MLflow", "Search traces and manage assessments on a configured MLflow tracking server. Backend credentials depend on the tracker.",
@@ -545,7 +550,7 @@ SERVERS: list[Server] = [
     Server("MartLLM", "Price a chat, image, video, music or speech generation before running it, then run it under that quoted maximum; prepaid, no free tier.",
            Category.ai_ml, "MartLLM", official=True, transports=(Transport.http,),
            install="(remote HTTP) https://api.martllm.com/mcp",
-           homepage="https://martllm.com/docs/mcp?ref=agent:mcp-servers-directory",
+           homepage="https://martllm.com/docs/mcp",
            auth_required=True, tags=("media-generation", "image", "video", "cost-control", "paid")),
     Server("Hugging Face Hub", "Search public models, datasets, Spaces and papers. Sign in for account-specific tools.",
            Category.ai_ml, "Hugging Face", official=True, language="TypeScript", transports=(Transport.http, Transport.stdio),
@@ -666,7 +671,7 @@ SERVERS: list[Server] = [
            install="(remote HTTP) https://mcp.leadsets.ai",
            repo="https://github.com/leadsets/leadsets-mcp", homepage="https://www.leadsets.ai",
            auth_required=True, tags=("b2b-data", "enrichment", "lead-generation", "email-verification")),
-    Server("Airscale", "Build targeted prospect lists, find verified emails and phone numbers, and enrich leads with 30+ data providers; hosted remote MCP server with 45 tools, paid SaaS with 14-day free trial from $49/mo.",
+    Server("Airscale", "Build prospect lists, find email addresses and phone numbers and enrich leads in an Airscale workspace. Paid service with a free trial.",
            Category.data_apis, "Airscale", official=True, transports=(Transport.http,),
            install="(remote OAuth 2.0 + PKCE or Bearer API key) https://mcp.airscale.io/mcp",
            homepage="https://docs.airscale.io/mcp/airscale-mcp-server",
