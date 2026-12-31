@@ -641,4 +641,9 @@ SERVERS: list[Server] = [
            install="(remote HTTP) https://mcp.leadsets.ai",
            repo="https://github.com/leadsets/leadsets-mcp", homepage="https://www.leadsets.ai",
            auth_required=True, tags=("b2b-data", "enrichment", "lead-generation", "email-verification")),
+    Server("Airscale", "Build targeted prospect lists, find verified emails and phone numbers, and enrich leads with 30+ data providers; hosted remote MCP server with 45 tools, paid SaaS with 14-day free trial from $49/mo.",
+           Category.data_apis, "Airscale", official=True, transports=(Transport.http,),
+           install="(remote OAuth 2.0 + PKCE or Bearer API key) https://mcp.airscale.io/mcp",
+           homepage="https://docs.airscale.io/mcp/airscale-mcp-server",
+           auth_required=True, tags=("b2b-data", "enrichment", "lead-generation", "email-finder", "hosted")),
 ]
