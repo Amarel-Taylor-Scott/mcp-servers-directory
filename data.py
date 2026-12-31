@@ -408,6 +408,11 @@ SERVERS: list[Server] = [
            repo="https://github.com/ultramcp/ultra-plugins",
            homepage="https://www.ultramcp.com",
            auth_required=True, tags=("knowledge", "team", "skills")),
+    Server("ReMynd", "Let an agent search what was on your screen and in your calls, as recorded on your own computer by the ReMynd desktop app. Read-only, no API key.",
+           Category.memory_knowledge, "ReMynd", official=True,
+           install="claude mcp add --transport stdio remynd -- /Applications/ReMynd.app/Contents/Helpers/remynd-mcp",
+           repo="https://github.com/move37-com/remynd-mcp", homepage="https://remyndai.com",
+           tags=("memory", "screen", "calls", "local")),
 
     # --- Data & external APIs ---
     Server("Xero Developer Remote MCP", "Read and update authorized accounting data. Starter apps can use a demo organization.",
