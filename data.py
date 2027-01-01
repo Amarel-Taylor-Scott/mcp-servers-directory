@@ -415,6 +415,13 @@ SERVERS: list[Server] = [
            tags=("memory", "screen", "calls", "local")),
 
     # --- Data & external APIs ---
+    Server("TxGuard", "Pre-sign security checks for AI agents: simulates unsigned EVM and Solana transactions, tests tokens for honeypots, and inspects addresses, EIP-712 signatures and x402 payment requests, returning ALLOW/WARN/BLOCK.",
+           Category.finance, "idioma", transports=(Transport.http,),
+           install="(remote Streamable HTTP) https://txguard.app/mcp",
+           repo="https://github.com/idioma/txguard",
+           homepage="https://txguard.app",
+           auth_required=False,
+           tags=("security", "crypto", "pre-sign", "x402", "read-only")),
     Server("Xero Developer Remote MCP", "Read and update authorized accounting data. Starter apps can use a demo organization.",
            Category.finance, "Xero", official=True,
            transports=(Transport.http,),
