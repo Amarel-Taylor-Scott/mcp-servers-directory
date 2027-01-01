@@ -341,6 +341,13 @@ SERVERS: list[Server] = [
            install="(remote HTTP) https://mcp.deepwiki.com/mcp",
            homepage="https://docs.devin.ai/work-with-devin/deepwiki-mcp", tags=("github", "docs", "code-search")),
 
+    Server("AgentFirmware", "One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.",
+           Category.dev_tools, "Kenneth E. Sweet Jr. / PromptFluid", official=True, transports=(Transport.http,),
+           install="(remote OAuth) https://agentfirmware.com/mcp",
+           repo="https://github.com/SweetKenneth/agentfirmware-mcp",
+           homepage="https://agentfirmware.com",
+           auth_required=True, tags=("developer-tools", "hosted", "agents")),
+
     # --- Productivity & docs ---
     Server("Cal.com", "Check calendar availability and book meetings using the connected user's scheduling permissions.",
            Category.productivity, "Cal.com", official=True,
