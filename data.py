@@ -645,6 +645,11 @@ SERVERS: list[Server] = [
            tags=("creative-coding", "shaders", "gamedev", "animation", "video", "catalog")),
 
     # --- Additional first-party resources ---
+    Server("Infron Docs", "Search API guides, read model routing examples and report documentation issues through GitBook.",
+           Category.dev_tools, "Infron", official=True, transports=(Transport.http,),
+           install="(remote HTTP) https://infronai.gitbook.io/docs/~gitbook/mcp",
+           homepage="https://infron.ai/docs/llms.txt",
+           tags=("documentation", "api", "inference")),
     Server("Context7", "Retrieve library documentation and code examples via a hosted API; API key recommended for higher limits.",
            Category.dev_tools, "Upstash", official=True, transports=(Transport.http,),
            install="(remote HTTP) https://mcp.context7.com/mcp",
