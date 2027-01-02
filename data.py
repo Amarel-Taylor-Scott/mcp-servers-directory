@@ -210,6 +210,11 @@ SERVERS: list[Server] = [
            Category.search_web, "Firecrawl", official=True, language="TypeScript",
            install="npx -y firecrawl-mcp",
            repo="https://github.com/mendableai/firecrawl-mcp-server", auth_required=True, tags=("scrape", "crawl")),
+    Server("Shiqu MCP", "Discover new tech products and rankings; read-only product search and detail lookup need no token.",
+           Category.search_web, "Shiqu", official=True, language="TypeScript", transports=(Transport.http,),
+           install="(remote HTTP) https://www.shiqu.net/api/mcp",
+           repo="https://github.com/reenva/shiqu-MCP", homepage="https://www.shiqu.net/mcp",
+           tags=("products", "search", "rankings", "tech")),
 
     # --- Search engines for indexed data ---
     Server("Elastic Agent Builder", "Run configured search tools and query Elasticsearch data through Kibana.",
